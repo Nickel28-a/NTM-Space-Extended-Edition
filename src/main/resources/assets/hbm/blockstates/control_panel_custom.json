@@ -1,0 +1,22 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "hbm:control_panel_custom"
+  },
+  "variants": {
+    "facing": {
+      "north": {},
+      "south": {},
+      "east": {},
+      "west": {}
+    },
+    "up": {
+      "true": {},
+      "false": {}
+    },
+    "down": {
+      "true": {},
+      "false": {}
+    }
+  }
+}

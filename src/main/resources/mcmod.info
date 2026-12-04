@@ -1,0 +1,26 @@
+[
+  {
+    "modid": "hbmspace",
+    "name": "NTM:Space-Extended Edition",
+    "description": "Space Addon, ported right from 1.7.10 for HBM's Nuclear Tech. This branch targets the NTM: Extended Edition 3.x API.",
+    "version": "${version}",
+    "credits": "\n\nHBMMods: original creator\nMellow&JameH2: 1.7.10 space fork author\nTh3_Sl1ze, Movblock: NTM:CE addon authors\nNTM: Extended Edition port and compatibility layer: see repository contributors",
+    "logoFile": "assets/hbmspace/textures/logo.png",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/Nickel28-a/NTM-Space-Extended-Edition",
+    "updateUrl": "",
+    "authorList": [
+      "Th3_Sl1ze",
+      "Movblock",
+      "Mellow",
+      "JameH2",
+      "HBMMods/The Bobcat"
+    ],
+    "parent": "",
+    "screenshots": [],
+    "dependencies": [
+      "mod_MinecraftForge",
+      "hbm"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+package com.hbmspace.inventory.recipes.tweakers;
+
+import com.hbm.inventory.RecipesCommon;
+import com.hbm.inventory.fluid.FluidStack;
+import com.hbm.inventory.fluid.Fluids;
+import com.hbmspace.compat.recipes.SpaceMixerRecipe;
+import com.hbm.items.ModItems;
+import com.hbmspace.blocks.BlockEnumsSpace;
+import com.hbmspace.blocks.ModBlocksSpace;
+import com.hbmspace.inventory.OreDictManagerSpace;
+import com.hbmspace.items.ModItemsSpace;
+import net.minecraftforge.oredict.OreDictionary;
+
+import static com.hbmspace.compat.recipes.SpaceMixer.register;
+
+public class MixerRecipesTweaker {
+
+    public static void init() {
+        // TODO replace a few recipes, should find them in 1.7 upstream
+
+        register(com.hbmspace.inventory.fluid.Fluids.SMILK, new SpaceMixerRecipe(500, 50).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.MILK, 500)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.strawberry, 4)));
+        register(com.hbmspace.inventory.fluid.Fluids.COFFEE, new SpaceMixerRecipe(100, 50).setStack1(new FluidStack(Fluids.WATER, 500)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.powder_coffee, 4)));
+        register(com.hbmspace.inventory.fluid.Fluids.TEA, new SpaceMixerRecipe(200, 50).setStack1(new FluidStack(Fluids.WATER, 500)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.tea_leaf, 2)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.ELBOWGREASE, new SpaceMixerRecipe(1000, 50).setStack1(new FluidStack(Fluids.REFORMGAS, 500)).setStack2(new FluidStack(Fluids.SYNGAS, 500)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.HTCO4, new SpaceMixerRecipe(250, 50).setStack1(new FluidStack(Fluids.NITRIC_ACID, 500)).setSolid(new RecipesCommon.ComparableStack(ModItems.nugget_technetium)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.MINSOL, new SpaceMixerRecipe(500, 50).setStack1(new FluidStack(Fluids.NITRIC_ACID, 500)).setSolid(new RecipesCommon.ComparableStack(ModBlocksSpace.ore_mineral, 1, OreDictionary.WILDCARD_VALUE)));
+        register(Fluids.REDMUD, new SpaceMixerRecipe(50, 100).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.HCL, 1400)).setSolid(new RecipesCommon.ComparableStack(ModBlocksSpace.duna_sands, 4)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.DICYANOACETYLENE, new SpaceMixerRecipe(750, 50).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.AMMONIA, 300)).setStack2(new FluidStack(Fluids.UNSATURATEDS, 500))); //too powerful, needs change
+        register(Fluids.ETHANOL, new SpaceMixerRecipe(450, 30).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.CHLOROETHANE, 250)).setStack2(new FluidStack(Fluids.REDMUD, 300)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.SCUTTERBLOOD, new SpaceMixerRecipe(550, 50).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.HCL, 300)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.scuttertail)));
+        register(com.hbmspace.inventory.fluid.Fluids.CONGLOMERA, new SpaceMixerRecipe(1000, 70).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.AQUEOUS_NICKEL, 250)).setSolid(new RecipesCommon.ComparableStack(ModBlocksSpace.stone_resource, 1, BlockEnumsSpace.EnumStoneType.CONGLOMERATE.ordinal())));
+        register(com.hbmspace.inventory.fluid.Fluids.AQUEOUS_NICKEL, new SpaceMixerRecipe(1000, 80).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.BRINE, 250)).setSolid(new RecipesCommon.OreDictStack(OreDictManagerSpace.NIM.dust())));
+        register(com.hbmspace.inventory.fluid.Fluids.AQUEOUS_COPPER, new SpaceMixerRecipe(1000, 80).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.BRINE, 250)).setSolid(new RecipesCommon.ComparableStack(ModItems.powder_copper)));
+        register(com.hbmspace.inventory.fluid.Fluids.VINYL,
+                new SpaceMixerRecipe(1000, 20).setStack1(new FluidStack(Fluids.RADIOSOLVENT, 250)).setSolid(new RecipesCommon.ComparableStack(ModBlocksSpace.pvc_log)),
+                new SpaceMixerRecipe(500, 20).setStack1(new FluidStack(Fluids.RADIOSOLVENT, 125)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.powder_pvc)),
+                new SpaceMixerRecipe(500, 20).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.HGAS, 500)).setStack2(new FluidStack(Fluids.UNSATURATEDS, 250)).setSolid(new RecipesCommon.ComparableStack(ModItems.powder_cadmium)));
+        register(com.hbmspace.inventory.fluid.Fluids.CBENZ, new SpaceMixerRecipe(250, 20).setStack1(new FluidStack(Fluids.RADIOSOLVENT, 500)).setSolid(new RecipesCommon.ComparableStack(ModItemsSpace.leaf_pet, 32)));
+
+        register(com.hbmspace.inventory.fluid.Fluids.LITHYDRO, new SpaceMixerRecipe(1000, 100).setStack1(new FluidStack(com.hbmspace.inventory.fluid.Fluids.BRINE, 125)).setSolid(new RecipesCommon.ComparableStack(ModItems.powder_lithium, 3)));
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "normal": { "model": "hbm:sellafield_0_1" },
+    "meta=0": { "model": "hbm:sellafield_0_1" },
+    "meta=1": { "model": "hbm:sellafield_0_2" },
+    "meta=2": { "model": "hbm:sellafield_0_3" },
+    "meta=3": { "model": "hbm:sellafield_0_4" },
+    "meta=4": { "model": "hbm:sellafield_0_4" },
+    "meta=5": { "model": "hbm:sellafield_0_4" },
+    "meta=6": { "model": "hbm:sellafield_0_4" },
+    "meta=7": { "model": "hbm:sellafield_0_4" },
+    "meta=8": { "model": "hbm:sellafield_0_4" },
+    "meta=9": { "model": "hbm:sellafield_0_4" },
+    "meta=10": { "model": "hbm:sellafield_0_4" },
+    "meta=11": { "model": "hbm:sellafield_0_4" },
+    "meta=12": { "model": "hbm:sellafield_0_4" },
+    "meta=13": { "model": "hbm:sellafield_0_4" },
+    "meta=14": { "model": "hbm:sellafield_0_4" },
+    "meta=15": { "model": "hbm:sellafield_0_4" }
+  }
+}
