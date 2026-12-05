@@ -1,7 +1,19 @@
 # NTM:Space-Extended Edition
 
+[![Release](https://img.shields.io/github/v/release/Nickel28-a/NTM-Space-Extended-Edition?include_prereleases&label=release)](https://github.com/Nickel28-a/NTM-Space-Extended-Edition/releases)
+[![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue)](LICENSE)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.12.2-green)](#)
+[![Forge](https://img.shields.io/badge/Forge-14.23.5.2860-orange)](#)
+
 > **Status: early beta (0.1.0-beta).** The port is playable and the content works, but polish and
 > balance are still in progress. Please report crashes with the crash report attached.
+
+## Download
+
+Grab the latest jar from the [Releases page](https://github.com/Nickel28-a/NTM-Space-Extended-Edition/releases).
+The release jars are **not** built by CI (the HBM Extended runtime is an external 60 MB dependency that
+is not committed), so always download the attached `NTM-Space-1.12.2-<version>.jar` instead of the
+auto-generated "Source code" archives.
 
 A port of **NTM: Space** (the space addon for HBM's Nuclear Tech) to the **HBM's Nuclear Tech:
 Extended Edition 3.x** API for Minecraft 1.12.2.
@@ -44,6 +56,9 @@ with a compatibility layer and re-registers all addon content natively for Exten
 | JEI | optional, recommended |
 
 ## Installation
+
+> For **players**: the only file you need is the release jar. The `libs/` folder in this repository
+> contains build-time dependencies for compiling the mod - do not copy it into Minecraft.
 
 1. Install Minecraft Forge 1.12.2 and **HBM's NTM Extended Edition 3.0.3**.
 2. Drop `NTM-Space-1.12.2-0.1.0-beta.jar` into the `mods` folder.
